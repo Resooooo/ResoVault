@@ -1,0 +1,118 @@
+body{
+    background-color: #0A1D14;
+    font-family: "Pathway Extreme", sans-serif;
+}
+
+header{
+    font-family: "Pathway Extreme", sans-serif;
+    display: grid;
+    grid-auto-flow: column;
+    top: 0;
+    height: 11vh;
+    background-color: #141315;
+    width: 100%;
+    position: sticky;
+    text-decoration: none;
+    text-align: center;
+    grid-template-columns: 1fr 1fr 1fr 2fr 1fr 1fr 1fr ;
+    align-items: center ;
+    justify-items: center ;
+    filter: drop-shadow(2px 5px 5px #000000);
+    z-index: 2000;
+}
+
+a{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    color: #F4EEFF;
+    font-size: 16px;
+}
+
+#sec02{
+    display: grid;
+    color: #F4EEFF;
+    grid-template-rows: 0.1fr 0.5fr 1fr 1fr;
+    justify-items: center;
+    font-weight: 300;
+}
+
+.cad{
+    text-decoration: underline;
+}
+
+h3{
+    font-weight: 300;
+    color: #F4EEFF;
+    grid-row: 2;
+    font-size: 48px;
+    margin-bottom: 0;
+}
+
+
+#sec02 .imei{
+    grid-row: 3;
+    font-weight: 300;
+    color: #F4EEFF;
+    font-size: 12px;
+}
+
+#pedoruhan{
+    width: 3vh;
+}
+
+#criarconta{
+    width: 20vh;
+}
+
+.enviar{
+    margin-top: 2vh;
+    text-align: center;
+}
+
+h5{
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+.logo{
+height: 8vh;
+grid-column: 1;
+}
+
+#icon{
+    grid-column: 4;
+    height: 3vh;
+}
+
+input{
+    width: 35vh;
+    height: 4vh;
+    font-size: 12px;
+    border-radius: 6px;
+    background-color: #F4EEFF;
+}
+
+footer{
+    background-color:#141315;
+    height: 10vh;
+    
+}
+
+hr{
+    opacity: 20%;
+}
+
+h4{
+    color:white;
+    opacity: 20%;
+    font-size: 12px;
+    font-weight: light;
+}
+
+#fote{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content:space-between;
+}

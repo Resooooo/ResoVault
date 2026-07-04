@@ -1,0 +1,210 @@
+body{
+    background-color: #141315;
+    font-family: "Pathway Extreme", sans-serif;
+}
+
+
+header{
+        font-family: "Pathway Extreme", sans-serif;
+    display: grid;
+    top: 0;
+    height: 11vh;
+    background-color: #141315;
+    width: 100%;
+    position: sticky;
+    text-decoration: none;
+    text-align: center;
+    grid-template-columns: 1fr 1fr 1fr 2fr 1fr 1fr 1fr ;
+    align-items: center ;
+    justify-items: center ;
+    filter: drop-shadow(2px 5px 5px #000000);
+    z-index: 2000;
+}
+
+a{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    color: #D9D9D9;
+    font-size: 16px;
+}
+.logo{
+height: 8vh;
+
+}
+.icon{
+    height: 3vh;
+}
+
+#icon{
+    grid-column: 7;
+    display: grid;
+    grid-template-columns: repeat(3,0.25fr);
+    gap: 50%;
+    justify-content: start;
+}
+
+#sec01{
+    background-color: #0B3221;
+    width: 80%;
+    display: flex;
+    justify-items: flex-start;
+}
+
+.ban{
+    font-size: 128px;
+    color: #D9D9D9;
+}
+
+#bannerad{
+    text-align: center;
+    width: 20%;
+    background-color: #D87CFF;
+    margin-top: 11vh;
+}
+
+h1{
+    font-size: 128px;
+    color: #D9D9D9;
+    font-weight:900;
+    font-style: italic;
+}
+
+#sec02{
+    background-color: #141315;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+}
+
+form{
+    width: 140vh;
+}
+
+input{
+    color: #D9D9D9;
+    margin-top: 4vh;
+    width: 140vh;
+    height:3vh;
+    filter: drop-shadow(2px 5px 5px #000000);
+}
+
+input::placeholder{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #135E3D;
+    font-size: 10px;
+    font-weight: 500;
+    padding-left: 1vh;
+    background-image: url(img/lupa.png);
+    background-position:99%;
+    background-repeat: no-repeat;
+    background-size: 1.3em;
+}
+
+#produtos{
+    width: 100%;
+}
+
+.promosao{
+    grid-row: 2;
+    display: grid;
+    top: 0;
+    height: 50vh;
+    background-color:#141315;
+    width: 100%;
+    text-decoration: none;
+    text-align: center;
+    grid-template-columns: 0.35fr 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+} 
+
+h6{
+    font-size: 16px;
+    color: #D9D9D9;
+    font-weight: 800;
+    font-style: italic;
+    margin-top: 0;
+    z-index: 500;
+    margin-bottom: 0;
+}
+
+h5{
+    font-size: 18px;
+    color: #D9D9D9;
+    font-weight: 800;
+    font-style: italic;
+    margin-top: 0;
+    z-index: 500;  
+}
+
+h2{
+    color:#0B3221;
+    font-size: 35px;
+}
+
+.prod3{
+    margin-top: 8vh;
+    height: 60%;
+    filter: drop-shadow(2px 5px 5px #000000); 
+}
+
+footer{
+    position: relative;
+    bottom: 0;
+    background-color:#141315;
+    height: 10vh;
+    width: 100%;
+}
+
+hr{
+    opacity: 20%;
+}
+
+h4{
+    color:white;
+    opacity: 20%;
+    font-size: 12px;
+    font-weight: light;
+}
+
+#fote{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content:space-between;
+}
+
+.titulo{
+    text-decoration: none;
+    text-align: center;
+    font-size: 36px;
+    color: #D9D9D9;
+    font-weight: 600;
+    margin-top: 2vh;
+    margin-bottom: 0vh;
+    z-index: 500;
+}
+
+#barrinha{
+    margin-top: 4vh;
+    display: grid;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+}
+
+#barrinha img{
+    height: 8vh;
+    margin-left: 9vh;
+    filter: drop-shadow(2px 5px 5px #000000); 
+}
+
+#filtro{
+    position: fixed;
+    left: -5vh;
+    top: 14vh;
+}

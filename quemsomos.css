@@ -1,0 +1,144 @@
+body{
+    background-color: #141315;
+    font-family: "Pathway Extreme", sans-serif;
+}
+
+header{
+        font-family: "Pathway Extreme", sans-serif;
+    display: grid;
+    top: 0;
+    height: 11vh;
+    background-color: #141315;
+    width: 100%;
+    position: sticky;
+    text-decoration: none;
+    text-align: center;
+    grid-template-columns: 1fr 1fr 1fr 2fr 1fr 1fr 1fr ;
+    align-items: center ;
+    justify-items: center ;
+    filter: drop-shadow(2px 5px 5px #000000);
+    z-index: 2000;
+}
+
+a{
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    color: #D9D9D9;
+    font-size: 16px;
+}
+
+.logo{
+height: 8vh;
+
+}
+.icon{
+    height: 3vh;
+}
+
+#icon{
+    grid-column: 7;
+    display: grid;
+    grid-template-columns: repeat(3,0.25fr);
+    gap: 50%;
+    justify-content: start;
+}
+
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.hero {
+    color: #D9D9D9;
+  text-align: center;
+  margin: 80px 0;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.7;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  color: #D9D9D9;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(0,0,0,1), rgba(100,0,150,1));
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:nth-child(2) {
+  background: linear-gradient(90deg, rgba(80,0,120,1), rgba(0,0,0,1));
+}
+
+.icon {
+  font-size: 30px;
+}
+
+.cta {
+  text-align: center;
+  margin: 100px 0;
+  padding: 40px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(60,0,100,1), rgba(0,0,0,1));
+}
+
+.cta h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.cta span {
+  color: #a855f7;
+}
+
+.cta button {
+  padding: 12px 25px;
+  border: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #a855f7;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer{
+    background-color:#141315;
+    height: 10vh;
+    
+}
+
+hr{
+    opacity: 20%;
+}
+
+h4{
+    color:white;
+    opacity: 20%;
+    font-size: 12px;
+    font-weight: light;
+}
+
+#fote{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content:space-between;
+}
